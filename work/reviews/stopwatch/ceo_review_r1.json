@@ -1,0 +1,36 @@
+{
+  "slug": "stopwatch",
+  "round": 1,
+  "artifact": "C:\\Users\\alber\\VentureOS\\work\\videos\\stopwatch\\stopwatch.mp4",
+  "sha256": "aba1dd036a6952601a8d49f1668bb878a1b30096779a16ee702f620f20cfbd1f",
+  "verdict": "CHANGES",
+  "owner_notes_answered": [
+    {"note": "slides video: \"horrible, video talks by it self\"", "answered": true, "evidence": "Real animated 3D story, not slides. About 26 shot changes in 51.5 s (about 2 s per shot). Character or prop motion in every shot. Voice and picture tell the same story beat by beat."},
+    {"note": "toon-3D film: \"almost the main target but voices and stuff need a lot of improvement\"", "answered": false, "evidence": "One voice only. Gemini reports it as synthetic, uniformly upbeat, barely changing at the 85-year-old low point. Pace 3.07 words/s against a 2.6-2.8 target. No ambience bed. Music is one loop with no mood changes."},
+    {"note": "Roblox promo: \"voice sounds a lot robotic, needs more characters, more everything, needs to be like the example shown reels\"", "answered": false, "evidence": "About 6 featured characters plus a crowd on screen, but none of them speak. Reference format B sets narrator plus 3-5 distinct character voices."}
+  ],
+  "fixes": [
+    {"severity": "must", "where": "20.9-24.1 boss, 24.1-28.7 kid, 28.7-33.6 thief/lady, 33.6-39.9 girl, optional 42.2-45.6 engraving", "problem": "No character dialogue; the boss yells in silence.", "fix": "Add 4 short lines (1-3 s), each in its own ElevenLabs voice, original wording: boss mid-yell frozen on the click; kid 'Whoa, how did I...?'; lady 'My purse!' or thief yelp; girl 'Who wrote this?'. Optional whispered 'Turn it back'. Duck narrator and music 6-8 dB under each line. Trim narration to stay at 60 s or less."},
+    {"severity": "must", "where": "whole video, especially 0-3, 38.8-42.2, 45.6-48 s", "problem": "Narrator is synthetic and at one energy level. 3.07 words/s, no breaths at act turns.", "fix": "Regenerate line by line with emotion per act: cocky hook; smug clicks; heavier for girl and letter; tired near-whisper for 'My hair is white. My knees hurt.'; hushed engraving; relieved 'Every year came back.' 0.3-0.5 s of air before 'Then the girl', 'My hair' and 'So I did'. Get to about 2.8 words/s by cutting words."},
+    {"severity": "must", "where": "build_timeline.py sound section", "problem": "No ambience bed and no footstep foley.", "fix": "Street ambience under street shots, office room tone with typing at 20.9-24.1. Hard-cut ambience to silence on every click and restore it on every unfreeze. Footsteps on the run (14.4-18.0) and the crowd walk (6-8 s)."},
+    {"severity": "must", "where": "music 0-51.4 s", "problem": "One looping track with no mood change.", "fix": "Sectioned score: light and curious 0-14; driving percussion 14-33.6; sad piano 33.6-42.2; drone plus riser 42.2-45.6; bright swell 45.6-48; light theme returns at 48 for the loop."},
+    {"severity": "must", "where": "30.6-33.6 s purse shot", "problem": "Hero, thief and lady pile into one silhouette; the purse is never visible; 'I took it back' cannot be read.", "fix": "Re-block or swing the camera about 40 degrees so the three separate. Make the purse saturated and larger. Animate it from the thief's hand to the hero's to the lady's, with a push-in on 'took it back'."},
+    {"severity": "should", "where": "26.2-28.7 s catch", "problem": "Kid's arm covers half the hero's face; stiff pose.", "fix": "Lower the near arm or use a 3/4 camera. Looser mid-fall pose."},
+    {"severity": "should", "where": "2.1-2.9, 30.9, 46.6 s tracker", "problem": "Reads 25 YRS over the 85-year-old face; delta label overlaps at 30.9; 63 YRS over the young face at 46.6.", "fix": "Show 85 YRS in red (or hide the tracker) during hook_old. Move the delta label about 40 px lower or fade it before the roll. Sync the face swap with the counter or roll faster."},
+    {"severity": "should", "where": "35.97-39.9, 42.17-45.57, 47.87-51.43 s", "problem": "Holds of 3.4-3.9 s; letter frames 38.8-39.9 nearly static.", "fix": "Punch-in cuts: close-up of the girl with the letter (about 38.6 s), crown macro (about 44 s), close-up of the watch on the sidewalk (about 49.5 s)."},
+    {"severity": "should", "where": "45.6 s rewind", "problem": "The crown spin is tiny and washed out by haze.", "fix": "0.6-0.8 s macro of a thumb turning the crown with a curved-arrow trail and a ratchet SFX, before the haze."},
+    {"severity": "should", "where": "captions", "problem": "Function words drawn at 35-45% of keyword size; hard to read at thumbnail size.", "fix": "Minimum caption scale about 80% of keyword size."},
+    {"severity": "should", "where": "9.0-10.9 s reflection", "problem": "No window or mirror visible.", "fix": "Frame through a shop-window pane (glass edge, tint, mirrored offset), then pop the gray hair."},
+    {"severity": "should", "where": "40.0-42.2 s bench", "problem": "White knee and shoe blocks fill the bottom third.", "fix": "Raise or pull back the camera so bench, cane and posture read; small tremble on the cane hand."},
+    {"severity": "should", "where": "21.4-24.1 s donut", "problem": "The hero's arm hides his face during the bite.", "fix": "Turn the hero 3/4 to camera."},
+    {"severity": "should", "where": "0-3 and 47.9-51.4 s loop", "problem": "The last line repeats line 2, not line 1, so the loop stutters. The freezes add up to 60 frozen seconds against the hook's 'In 40 seconds'.", "fix": "End on a line that leads into 'I'm 25' (for example the hero picking up the watch in the hook framing), or reword the hook so the numbers match the rule."}
+  ],
+  "blocked_on_owner": [],
+  "hands_on": {
+    "minutes": 6,
+    "did": ["Frame every 1 s (52 frames) viewed in order", "17 full-res keyframes", "2-3 fps tiles inside the long holds", "Full Gemini watch-through with sound"],
+    "felt_wrong": ["Hook works; would keep watching past 2 s and 10 s", "14-30 s repeats 'Click. N seconds. Age.' five times in one voice and one loop; feels like a list", "Purse shot is a pile of limbs", "Nothing changes in the sound at the emotional low point", "Tracker reads 25 YRS over the old face in the hook", "Rewind is a white haze; the crown turn is not visible", "Ending replays the second sentence, so the loop stutters"]
+  },
+  "checks_run": ["sha256 of artifact and source copy (match)", "ffprobe: h264 1080x1920 30 fps 51.47 s; AAC 48 kHz stereo 51.48 s", "ebur128: -14.0 LUFS integrated, -2.6 dBFS true peak, LRA 3.5 LU", "scene detection: about 26 cuts, three shots over 3 s", "1 s contact sheets, 17 full-res keyframes, hold tiles", "voiceover.words.json: 154 words, 3.07 words/s, longest gap 720 ms", "build_timeline.py sound section read", "Gemini analyze_video on the local file", "docs/video-reference-style.md, script.md, narration.txt, sfx_cues.json, i-x20 CLAUDE.md read"],
+  "not_checked": ["Human listening (audio verdicts are Gemini plus measured proxies)", "Real-time playback in a live player", "No pipeline brief in work/briefs for stopwatch; script.md used as the promise", "Frame-exact caption sync", "Originality search against similar stories"]
+}

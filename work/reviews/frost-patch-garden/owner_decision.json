@@ -1,0 +1,7 @@
+{
+  "slug": "frost-patch-garden",
+  "decision": "approved",
+  "decided_at": "2026-12-06",
+  "scope": "Accepted as finished: private test place 108814420132722 (universe 10779994829), cloud version 38, CEO PASS round 4. Not published; publishing is a separate owner step.",
+  "owner_todo": ["Set Max Players 60 to 6 in Game Settings > Places"]
+}

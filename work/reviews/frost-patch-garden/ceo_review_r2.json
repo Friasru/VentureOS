@@ -1,0 +1,86 @@
+{
+  "slug": "frost-patch-garden",
+  "round": 2,
+  "reviewed_at": "2026-12-06",
+  "reviewer": "CEO (general-purpose agent running docs/ceo-agent.md)",
+  "artifact": "Roblox Studio place 108814420132722 (universe 10779994829, private test experience), cloud version 31",
+  "sha256": "n/a (Roblox place, cloud version 31)",
+  "verdict": "CHANGES",
+  "pass_means": "ready for the owner to decide; not approved to publish",
+  "owner_notes_answered": [
+    {
+      "note": "there's no game",
+      "answered": true,
+      "evidence": "Fresh save: 0 coins, plant/growing/ripe hints live, guide beam (readback). Planted and harvested from bed edge; sold 16 and 24 (1 Frosted); shed panel; insufficient-coins rejection with sounds; /coins; Holly Row unlocked; Frost Carrot planted from lane, frosted, sold 'Sold 1 crop (1 Frosted x3) for 60 coins!'. Round-1 musts verified: shed gables clean from 4 sides, sign fits."
+    }
+  ],
+  "fixes": [
+    {
+      "severity": "must",
+      "where": "DataStore FrostPatchGarden_v1 key player_446465673",
+      "problem": "Review playtest wrote progress (coins 361, Holly Row, tutorialDone); unknown extra writes between sessions.",
+      "fix": "Reset after review, then verify full fresh-save hint chain (plant, growing, ripe, sell hint, shed nudge at 40) in the same session."
+    },
+    {
+      "severity": "should",
+      "where": "Hub.MarketStall back/front-left corner",
+      "problem": "Character walks into the stall from the back and gets wedged between crate stack, post and basket; needs a jump to escape.",
+      "fix": "Block the vendor area; close gaps narrower than a character."
+    },
+    {
+      "severity": "should",
+      "where": "Shed prompt",
+      "problem": "Prompt not shown when the camera faces away (3.6 studs).",
+      "fix": "Optional: move PromptPart to the door step."
+    },
+    {
+      "severity": "should",
+      "where": "Narrow/portrait UI",
+      "problem": "Squall banner covers the avatar for 30 s; chat notice overlaps coins/hint at spawn.",
+      "fix": "Collapse the banner to the HUD after ~3 s on narrow screens; move hints below chat."
+    },
+    {
+      "severity": "should",
+      "where": "EconomyService log",
+      "problem": "'sold 1 crops' in server log.",
+      "fix": "Singular."
+    },
+    {
+      "severity": "should",
+      "where": "Console rbxassetid://203785492",
+      "problem": "3 failures per session; plugin attribution unverified.",
+      "fix": "Confirm with plugins disabled or document."
+    }
+  ],
+  "blocked_on_owner": [
+    "Set server size to 6 (Game Settings > Places > Max Players); currently 60."
+  ],
+  "checks_run": [
+    "shed 4 sides + sign",
+    "stall front",
+    "greenhouse Plot5",
+    "Glowberry template properties",
+    "fresh-save hints plant/growing/ripe live",
+    "loop from bed edge",
+    "Holly Row through gate",
+    "stall walk test (wedged)",
+    "name sign TextFits + subtitle",
+    "AlwaysOnTop prompt claim consistent",
+    "console each session: no FrostPatch errors",
+    "ended in Edit"
+  ],
+  "not_checked": [
+    "sell hint and shed nudge live on v31",
+    "wide landscape play view",
+    "Glowberry glow lit in game",
+    "greenhouse decor in plots other than 5",
+    "7th-player kick live",
+    "audio audibility",
+    "2-player",
+    "live 180 s squall",
+    "real progression time",
+    "real phone"
+  ],
+  "verdict_note": "Was PASS; downgraded 2026-12-06 under the new owner rule: no PASS without a ~5-minute hands_on session. Round 3 adds it.",
+  "hands_on": null
+}

@@ -1,0 +1,31 @@
+{
+ "note": "per-channel power curves out=255*k*(in/255)^p, fit (log least squares) from face/torso/legs samples of test capture wob-48156000233 (baseline lighting, lantern off/on) to the HumanoidDescription colours; off target x0.9",
+ "off": [
+  [
+   0.618,
+   1.22
+  ],
+  [
+   0.59,
+   1.091
+  ],
+  [
+   0.467,
+   0.874
+  ]
+ ],
+ "on": [
+  [
+   0.857,
+   1.05
+  ],
+  [
+   1.116,
+   0.913
+  ],
+  [
+   0.783,
+   0.697
+  ]
+ ]
+}

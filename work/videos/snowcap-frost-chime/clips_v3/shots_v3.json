@@ -1,0 +1,17 @@
+[
+ {"shot": 1, "rec": "wob-48156000168", "src": 15.0, "x": [1180, 1180], "what": "hook: lantern lit, friend beside it, snow falling (ring C)"},
+ {"shot": 2, "rec": "wob-48156000168", "src": 7.0, "x": [1090, 1090], "what": "one ring: light pops on, first flakes arrive (ring C)"},
+ {"shot": 3, "rec": "wob-48156000165", "src": 0.3, "x": [1056, 1056], "what": "lantern at rest, no snow, slow push (rest take)"},
+ {"shot": 4, "rec": "wob-48156000165", "src": 5.4, "x": [1056, 1110], "what": "friend walks up to the lantern (rest take)"},
+ {"shot": 5, "rec": "wob-48156000165", "src": 10.8, "x": [1170, 1170], "what": "friend beside the lantern, low angle, empty sky (rest take)"},
+ {"shot": 6, "rec": "wob-48156000165", "src": 14.9, "x": [1160, 1110], "what": "three-quarter two-shot, no snow (rest take)"},
+ {"shot": 7, "rec": "wob-48156000165", "src": 18.9, "x": [1160, 1220], "what": "waiting by the lantern (rest take)"},
+ {"shot": 8, "rec": "wob-48156000165", "src": 22.0, "x": [1260, 1150], "what": "tilt from friend up to the empty sky (rest take)"},
+ {"shot": 9, "rec": "wob-48156000168", "src": 0.3, "x": [1056, 1056], "what": "slow push on the lantern head at rest (sentences 12-13)"},
+ {"shot": 11, "rec": "wob-48156000169", "src": 0.6, "x": [1056, 1056], "what": "he rings it: light pops on (ring D)"},
+ {"shot": 12, "rec": "wob-48156000166", "src": 9.0, "x": [1090, 1170], "what": "snow comes down on him (ring B)"},
+ {"shot": 13, "rec": "wob-48156000166", "src": 15.2, "x": [1056, 1056], "what": "close on his face in the snow (ring B)"},
+ {"shot": 14, "rec": "wob-48156000166", "src": 17.5, "x": [1056, 1056], "what": "tilt up into the falling snow (ring B)"},
+ {"shot": 15, "rec": "wob-48156000169", "src": 10.4, "x": [1056, 1056], "frames": 144, "what": "closing wide pull-back, snow over the garden (ring D)"},
+ {"shot": 15.5, "rec": "wob-48156000169", "src": 4.6, "x": [1056, 1056], "frames": 144, "what": "closing: lantern glowing in the snow (ring D)"}
+]

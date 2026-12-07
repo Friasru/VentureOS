@@ -1,0 +1,29 @@
+{
+  "slug": "stopwatch",
+  "round": 4,
+  "artifact": "C:/Users/alber/VentureOS/work/videos/stopwatch/stopwatch.mp4",
+  "sha256": "769d619cdb8f4e29fc4a81b3320bc2d8f936f000e079b8276ba420b342fedacb",
+  "verdict": "PASS",
+  "owner_notes_answered": [
+    {"note": "slides video: \"horrible, video talks by it self\"", "answered": true, "evidence": "An animated 3D story with 33 scene changes in 58.7 s. The twist at 49.2-54.5 s is three moving shots. The 1 fps frames match round 3; only the sound changed."},
+    {"note": "toon-3D film: \"almost the main target but voices and stuff need a lot of improvement\"", "answered": true, "evidence": "Voices: gemini-3.8-flash hears the narrator plus 5 character voices, the narrator old and frail at 46-50 s and laughing with relief at the end. Music: score_fx.wav drops 10 dB in frozen windows; score.mp3 loses energy above 5 kHz after 39 s. Ambience: on an audio-only copy with a neutral prompt naming no sounds, gemini-3.8-flash heard street traffic at 0-5 s, the street cutting off at 6 s, world sounds stopping on the clicks at 18, 22, 26, 35 and 41 s and coming back at 29 s and 44 s; it placed 20-24 s in an office from the room sound only."},
+    {"note": "Roblox promo: \"voice sounds a lot robotic, needs more characters, more everything, needs to be like the example shown reels\"", "answered": true, "evidence": "Five speaking characters with talking close-ups and coloured captions; gemini-3.8-flash gives every voice an emotion and calls none robotic. Street sound, freeze drop-outs, act-by-act music and action SFX meet the four sound layers in docs/video-reference-style.md."}
+  ],
+  "fixes": [
+    {"severity": "should", "where": "19.6-22.74 s office (amb3/sfx-003 phone 0.3, sfx-004 typing 0.9)", "problem": "Gemini named the office only from room sound; phone and typing not picked out. Phone peaks 11.0 dB under the mix in 1-4 kHz.", "fix": "Raise the phone ring about 8-10 dB, as loud as the donut bite at 23.5 s; put one ring in the voice gap at 20.62-20.94 s."},
+    {"severity": "should", "where": "25.34 s bike bell (amb3/sfx-005, 0.7)", "problem": "No Gemini pass heard the bell; 14.5 dB under the mix in 1-4 kHz; the only no-narrator event stepping under 6 dB (+4.7).", "fix": "Raise it 10-12 dB or use a brighter two-ring bell so the world layer steps up 6 dB or more."},
+    {"severity": "should", "where": "38.98-41.5 s and 44.5-47 s crowd chatter (amb3/chatter.wav)", "problem": "Gemini heard it as trains, an engine hum or a railway station, not people talking.", "fix": "Replace with a chatter clip with clear voices and laughter in the mid range, at the level of the splash."},
+    {"severity": "should", "where": "Unfreezes under narration: 16.84, 19.48, 29.19, 38.98, 44.50 s", "problem": "The narrator speaks through every click at about 13-19 dB in 1-4 kHz; full mix steps 6 dB at only 3 of 14 events.", "fix": "Optional: dip the narrator 3-4 dB for about 0.5 s after each unfreeze. Do not re-cut the narration."}
+  ],
+  "blocked_on_owner": [
+    "Narrator voice rights: the narrator is the voice set as ELEVENLABS_VOICE_ID, a clone named 'Rblx' of unknown origin. Only the owner can confirm it is their own clone or one licensed for commercial use. If not, approve swapping to an ElevenLabs premade or library voice with commercial rights.",
+    "Originality call: a similar Snapchat Spotlight Roblox story of 2026-10-27 (bought hours, ending on an old man in a shop-window reflection). Ours differs (a year per freeze, good deeds, crown-reversal twist, ends young) but shares the reflection-aging beat (9-11 s). The owner decides."
+  ],
+  "hands_on": {
+    "minutes": 6,
+    "did": ["1 fps frames across the whole 58.7 s, in order", "gemini-3.8-flash on the real file, neutral prompt", "gemini-3.8-flash direct question about the bed and six spot events", "audio-only copy (black picture) with the neutral prompt", "gemini-3.8-flash on the no-narrator diagnostic render"],
+    "felt_wrong": ["Picture unchanged from round 3 and still holds attention to the end", "Without the picture, Gemini hears a street, a stopped world on the first freeze, then the world coming back", "World sounds still on the quiet side: phone, typing, bell and chatter do not come through as themselves; chatter reads as a train", "Gemini reads disagree: neutral prompts hear street and drop-outs; the direct checklist says 'not heard' to every listed sound"]
+  },
+  "checks_run": ["sha256 of artifact and i-x20 output (769d619c...facb)", "ffprobe h264 1080x1920 58.70 s; AAC 58.71 s", "ebur128 -14.1 LUFS, -2.4 dBFS true peak, LRA 3.7 LU", "1 fps contact sheets", "1-4 kHz before/after on 14 events, full mix and no-narrator render", "amb3 spot-event peaks against the mix", "score_fx.wav vs score.mp3 inside/outside frozen windows", "no-narrator render correlation in voice-free gaps", "gemini-3.8-flash x4 (neutral, direct, audio-only, no-narrator)", "Read report.md Round 4, timeline.json"],
+  "not_checked": ["Human listening", "Whether the no-narrator render exactly equals the real mix minus narrator", "Spot-event levels outside 1-4 kHz", "The 10 dB music dip measured inside the rendered mix", "Real-time playback; frame-exact caption sync; own originality search"]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "file": "ambience/wind_soft.wav",
+    "seconds": 29.75,
+    "description": "Soft outdoor wind bed, gusting, seamless 30 s loop",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "ambience/night_garden.wav",
+    "seconds": 29.75,
+    "description": "Night garden: low air bed with crickets, 30 s loop",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "ambience/room_tone.wav",
+    "seconds": 29.75,
+    "description": "Quiet indoor room tone, 30 s loop",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "ambience/rain_light.wav",
+    "seconds": 29.75,
+    "description": "Light rain with droplets, 30 s loop",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "ambience/snow_hush.wav",
+    "seconds": 29.75,
+    "description": "Hushed snowy air with faint distant chimes, 30 s loop",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/chime.wav",
+    "seconds": 4.26,
+    "description": "Bright bell chime with reverb tail (rings, reveals)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/sparkle.wav",
+    "seconds": 3.26,
+    "description": "Rising sparkle arpeggio (magic, payoff)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/whoosh.wav",
+    "seconds": 0.9,
+    "description": "Air whoosh 0.9 s (cuts, camera moves)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/pop.wav",
+    "seconds": 0.15,
+    "description": "Cartoon pop (caption pops, items appearing)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/snow_step.wav",
+    "seconds": 0.22,
+    "description": "Single crunchy snow footstep",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/impact.wav",
+    "seconds": 2.36,
+    "description": "Deep cinematic impact boom (hook, reveal)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/riser.wav",
+    "seconds": 3.0,
+    "description": "3 s tension riser into a reveal",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/click.wav",
+    "seconds": 0.03,
+    "description": "Short UI click / tick",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/heartbeat.wav",
+    "seconds": 1.2,
+    "description": "Two-beat heartbeat (suspense)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/bass_drop.wav",
+    "seconds": 2.0,
+    "description": "Distorted bass drop (punchline, twist)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/glitch.wav",
+    "seconds": 0.36,
+    "description": "Digital glitch burst (record-scratch style beat change)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "sfx/ding.wav",
+    "seconds": 2.26,
+    "description": "Clean notification ding",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "music/cozy_lofi_80bpm.wav",
+    "seconds": 24.0,
+    "description": "Cozy lo-fi loop, 80 BPM, A minor, e-piano + soft drums (24 s)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "music/mystery_96bpm.wav",
+    "seconds": 20.0,
+    "description": "Mysterious plucked arpeggio over drone, 96 BPM, D minor (20 s)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "music/upbeat_120bpm.wav",
+    "seconds": 16.0,
+    "description": "Upbeat chiptune-pop loop, 120 BPM, C major (16 s)",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  },
+  {
+    "file": "music/cinematic_swell.wav",
+    "seconds": 12.76,
+    "description": "12 s cinematic pad swell for intros and endings",
+    "source": "synthesised by scripts/audio/synth_library.py (original, royalty-free)"
+  }
+]

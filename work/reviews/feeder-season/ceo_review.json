@@ -1,0 +1,26 @@
+{
+  "slug": "feeder-season",
+  "round": 1,
+  "reviewed_at": "2026-12-05",
+  "reviewer": "CEO (general-purpose agent running docs/ceo-agent.md)",
+  "artifact": "work/shop/feeder-season/ (art.svg, art_4500x5400.png, art_light_4500x5400.png, mockup_mug_1200.png, mockup_tee_1200.png, report.md)",
+  "sha256": "b46f1e968a81c79a7287987b2597fedb3411bfef7fc8d516475ccb65f82dd48a",
+  "verdict": "BLOCKED",
+  "owner_notes_answered": [
+    {"note": "need real product photo and link", "answered": false, "evidence": "Mockups are flat vector drawings captioned 'illustrative mockup'; no product URL in the package; files predate the rejection."},
+    {"note": "images are just 2d images, no real product", "answered": false, "evidence": "Same flat SVG mockups; not a real photo or a print provider's mockup."}
+  ],
+  "fixes": [
+    {"severity": "should", "where": "art_4500x5400.png, art_light_4500x5400.png", "problem": "No DPI metadata; brief asks for 300 DPI.", "fix": "Re-export with dpi=(300,300), keep 4500x5400 RGBA transparent."},
+    {"severity": "should", "where": "missing mug wrap / left-chest PNGs", "problem": "Only the full-front canvas exists.", "fix": "Export at the chosen provider's template sizes once a provider exists."},
+    {"severity": "should", "where": "mockup_mug_1200.png, mockup_tee_1200.png", "problem": "Internal layout previews, not listing images.", "fix": "Replace with the provider's generated mockups; do not fake a photoreal 'product photo'."}
+  ],
+  "blocked_on_owner": [
+    "Create a print-on-demand account (e.g. Printify or Printful) connected to a store (Etsy or Shopify); put its API token in .env.local as SHOP_PLATFORM_API_KEY. Store fees/subscriptions are spending: owner decides.",
+    "The app's shop adapter is not built yet ('Adapter not implemented in MVP'), so after the key exists the adapter must be built before an in-app product link exists.",
+    "A true real product photo needs a sample order (spending; approve the quoted price in chat).",
+    "A public link exists only after publishing, which needs the owner's approval and the human IP review."
+  ],
+  "checks_run": ["sha256sum", "ffprobe sizes", "PIL mode/transparency/dpi/alpha bbox", "viewed print PNGs composited on white and dark", "viewed both mockups at 1200x1200", "read mockup SVG sources", "tag/title length counts", "grep shop integration in src/server/seed.ts"],
+  "not_checked": ["print PNGs at full resolution pixel by pixel", "trademark pre-check not re-run (not legal clearance)", "live DB integration state", "provider templates and prices"]
+}

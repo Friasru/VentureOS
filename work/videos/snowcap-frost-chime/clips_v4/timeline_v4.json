@@ -1,0 +1,212 @@
+[
+ {
+  "shot": 1,
+  "what": "hook: lantern lit, friend beside it, snow falling (ring C4)",
+  "recording": "wob-48156000177",
+  "src_start": 15.0,
+  "src_end": 19.47,
+  "crop_x": [
+   1295,
+   1315
+  ],
+  "edit_start": 0.0,
+  "edit_end": 4.47,
+  "frames": 134
+ },
+ {
+  "shot": 2,
+  "what": "one ring: light pops on, first flakes arrive (ring C4)",
+  "recording": "wob-48156000177",
+  "src_start": 7.0,
+  "src_end": 11.83,
+  "crop_x": [
+   1226,
+   1226
+  ],
+  "edit_start": 4.467,
+  "edit_end": 9.3,
+  "frames": 145
+ },
+ {
+  "shot": 3,
+  "what": "lantern at rest, no snow, slow push (rest take)",
+  "recording": "wob-48156000175",
+  "src_start": 0.3,
+  "src_end": 4.53,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 9.3,
+  "edit_end": 13.53,
+  "frames": 127
+ },
+ {
+  "shot": 4,
+  "what": "friend walks up to the lantern (rest take)",
+  "recording": "wob-48156000175",
+  "src_start": 5.4,
+  "src_end": 9.07,
+  "crop_x": [
+   1192,
+   1246
+  ],
+  "edit_start": 13.533,
+  "edit_end": 17.2,
+  "frames": 110
+ },
+ {
+  "shot": 5,
+  "what": "friend beside the lantern, low angle, empty sky (rest take)",
+  "recording": "wob-48156000175",
+  "src_start": 10.8,
+  "src_end": 13.87,
+  "crop_x": [
+   1250,
+   1250
+  ],
+  "edit_start": 17.2,
+  "edit_end": 20.27,
+  "frames": 92
+ },
+ {
+  "shot": 6,
+  "what": "three-quarter two-shot, no snow (rest take)",
+  "recording": "wob-48156000175",
+  "src_start": 14.9,
+  "src_end": 18.17,
+  "crop_x": [
+   1440,
+   1440
+  ],
+  "edit_start": 20.267,
+  "edit_end": 23.53,
+  "frames": 98
+ },
+ {
+  "shot": 7,
+  "what": "waiting by the lantern (rest take)",
+  "recording": "wob-48156000175",
+  "src_start": 18.9,
+  "src_end": 21.13,
+  "crop_x": [
+   1320,
+   1340
+  ],
+  "edit_start": 23.533,
+  "edit_end": 25.77,
+  "frames": 67
+ },
+ {
+  "shot": 8,
+  "what": "tilt from friend up to the empty sky (rest take)",
+  "recording": "wob-48156000175",
+  "src_start": 22.0,
+  "src_end": 25.57,
+  "crop_x": [
+   1305,
+   1260
+  ],
+  "edit_start": 25.767,
+  "edit_end": 29.33,
+  "frames": 107
+ },
+ {
+  "shot": 9,
+  "what": "slow push on the lantern head at rest (sentences 12-13)",
+  "recording": "wob-48156000177",
+  "src_start": 0.3,
+  "src_end": 6.17,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 29.333,
+  "edit_end": 35.2,
+  "frames": 176
+ },
+ {
+  "shot": 11,
+  "what": "he rings it: light pops on (ring D4)",
+  "recording": "wob-48156000178",
+  "src_start": 0.6,
+  "src_end": 2.03,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 35.2,
+  "edit_end": 36.63,
+  "frames": 43
+ },
+ {
+  "shot": 12,
+  "what": "snow comes down on him (ring B4)",
+  "recording": "wob-48156000176",
+  "src_start": 9.0,
+  "src_end": 14.2,
+  "crop_x": [
+   1220,
+   1240
+  ],
+  "edit_start": 36.633,
+  "edit_end": 41.83,
+  "frames": 156
+ },
+ {
+  "shot": 13,
+  "what": "close on his face in the snow (ring B4)",
+  "recording": "wob-48156000176",
+  "src_start": 15.2,
+  "src_end": 16.93,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 41.833,
+  "edit_end": 43.57,
+  "frames": 52
+ },
+ {
+  "shot": 14,
+  "what": "tilt up into the falling snow (ring B4)",
+  "recording": "wob-48156000176",
+  "src_start": 17.5,
+  "src_end": 19.17,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 43.567,
+  "edit_end": 45.23,
+  "frames": 50
+ },
+ {
+  "shot": 15,
+  "what": "closing wide pull-back, snow over the garden (ring D4)",
+  "recording": "wob-48156000178",
+  "src_start": 10.4,
+  "src_end": 15.2,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 45.233,
+  "edit_end": 50.03,
+  "frames": 144
+ },
+ {
+  "shot": 15.5,
+  "what": "closing: lantern glowing in the snow (ring D4)",
+  "recording": "wob-48156000178",
+  "src_start": 4.6,
+  "src_end": 9.4,
+  "crop_x": [
+   1192,
+   1192
+  ],
+  "edit_start": 50.033,
+  "edit_end": 54.83,
+  "frames": 144
+ }
+]

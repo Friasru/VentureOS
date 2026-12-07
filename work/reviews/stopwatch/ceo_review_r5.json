@@ -1,0 +1,53 @@
+{
+  "slug": "stopwatch",
+  "round": 5,
+  "artifact": "C:/Users/alber/VentureOS/work/videos/stopwatch/stopwatch.mp4",
+  "sha256": "ba560636e0316c90db8786bb3d806b032727965a23cab240dd3e08da7b1e83a1",
+  "verdict": "PASS",
+  "owner_notes_answered": [
+    {"note": "slides video: \"horrible, video talks by it self\"", "answered": true, "evidence": "An animated 3D story with 33 scene changes in 58.7 s and a three-shot twist at 49.2-54.5 s. All 59 frames sampled at 1 fps are byte-identical to the round-4 frames."},
+    {"note": "toon-3D film: \"almost the main target but voices and stuff need a lot of improvement\"", "answered": true, "evidence": "Audio-only copy, neutral prompt, gemini-3.8-flash: street at 0-19 and 25-38 s (traffic, a horn, splashing water, a bike, passers-by); office at 19-24 and 39-46 s (room sound and office murmur); crowd cheering at 29-31 s, a murmur at 39-41 s, an 'ooh' at 44-45 s (the train reading is gone). World sound cuts off on the clicks at 6, 15, 18, 22, 26, 35 and 41 s and comes back at 9, 16, 29 and 44 s. Six voices; score_fx.wav drops 10 dB inside freezes."},
+    {"note": "Roblox promo: \"voice sounds a lot robotic, needs more characters, more everything, needs to be like the example shown reels\"", "answered": true, "evidence": "Five speaking characters plus the narrator, all clearly understandable. Gemini places street, office and a quiet close-up space by sound alone. All four sound layers from docs/video-reference-style.md are present."}
+  ],
+  "fixes": [
+    {"severity": "should", "where": "19.6-22.74 s office phone (amb3/sfx-003 at 0.9, plus a ring at 20.62-21.10)", "problem": "Audible, but heard alone Gemini reads it as a high-pitched whirring or squeal (a dental drill or Dremel), not a phone.", "fix": "Optional: swap in a classic double-ring office phone at the current level."},
+    {"severity": "should", "where": "25.34 s bike bell (amb4/bell_loud.wav)", "problem": "No Gemini read names a bell; it hears the bike rolling and rattling. The world layer does step up 6.5 dB.", "fix": "Optional: a single bright 'ding-ding' with a sharper attack right at 25.34 s."}
+  ],
+  "blocked_on_owner": [
+    "Narrator voice rights: the narrator is the voice set as ELEVENLABS_VOICE_ID, a clone named 'Rblx' of unknown origin. Only the owner can confirm it is their own clone or one licensed for commercial use. If not, approve swapping to an ElevenLabs premade or library voice with commercial rights.",
+    "Originality call: a similar Snapchat Spotlight Roblox story of 2026-10-27 (bought hours, ending on an old man in a shop-window reflection). Ours differs (a year per freeze, good deeds, crown-reversal twist, ends young) but shares the reflection-aging beat (9-11 s). The owner decides."
+  ],
+  "hands_on": {
+    "minutes": 6,
+    "did": [
+      "Viewed a frame every 1 s across the whole 58.7 s and byte-compared all 59 frames with round 4",
+      "Ran gemini-3.8-flash on an audio-only copy with a neutral prompt that named no sounds",
+      "Ran gemini-3.8-flash on 18-28 s of the audio-only copy, asking it to name each sound"
+    ],
+    "felt_wrong": [
+      "Picture unchanged; holds attention past 2 s, 10 s and to the end; the loop is clean.",
+      "With the picture removed, Gemini hears a street, an office, a crowd of real people, and the world stopping and returning. Clearest sound read of any round.",
+      "The office phone sounds like a squealing tool when heard on its own.",
+      "The bike bell is not heard as a bell.",
+      "Gemini called the boss's shout 'near clipping'; measured peak -3.1 dBFS, RMS -17.7 dB, no clipping: it is the delivery, not the mix."
+    ]
+  },
+  "checks_run": [
+    "sha256 of the artifact and of the i-x20 output/stopwatch.mp4 (both ba560636...83a1)",
+    "ffprobe: h264 1080x1920, 58.70 s, 1761 frames; AAC 58.71 s",
+    "ebur128: -13.8 LUFS integrated, -1.9 dBFS true peak, LRA 5.0 LU",
+    "astats: sample peak about -2.3 dBFS, flat factor 0",
+    "1-4 kHz before/after on 14 events: narrator-muted render 14/14 (smallest +6.5 dB at 25.34 s); full mix 4/14",
+    "Byte comparison of 59 frames (1 fps) against round 4: all identical",
+    "gemini-3.8-flash neutral prompt on the audio-only copy, whole file",
+    "gemini-3.8-flash on the 18-28 s clip of the audio-only copy",
+    "Read report.md Round 5 section"
+  ],
+  "not_checked": [
+    "Human listening: all audio verdicts are Gemini plus measured proxies",
+    "The phone-as-drill finding comes from a clip read only, which also missed sounds the whole-file read heard",
+    "Whether nonarr5.mp4 is exactly the real mix without the narrator",
+    "A sound-by-sound comparison with the round-4 file",
+    "Real-time playback; frame-exact caption sync; own originality search"
+  ]
+}

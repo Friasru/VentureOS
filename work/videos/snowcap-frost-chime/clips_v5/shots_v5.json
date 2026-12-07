@@ -1,0 +1,186 @@
+[
+ {
+  "shot": 1,
+  "take": "C",
+  "end": 2.2,
+  "what": "HOOK: friend cheers in falling snow beside the glowing lantern; fast push-in",
+  "sfx": "impact + whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 2,
+  "take": "C",
+  "end": 4.3,
+  "what": "lantern glowing in the snow; orbit",
+  "sfx": "whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 3,
+  "take": "A",
+  "end": 6.2,
+  "what": "one ring: lantern light pops on; push-in",
+  "sfx": "chime",
+  "grade": "on"
+ },
+ {
+  "shot": 4,
+  "take": "C",
+  "end": 8.3,
+  "what": "wide crane down over the snowy garden",
+  "sfx": "sparkle",
+  "grade": "on"
+ },
+ {
+  "shot": 5,
+  "take": "A",
+  "end": 10.4,
+  "what": "lantern light fades out (it sleeps); crane down the post",
+  "sfx": "whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 6,
+  "take": "A",
+  "end": 12.9,
+  "what": "friend walks toward camera and waves; follow pull-back",
+  "sfx": "footsteps",
+  "grade": "off"
+ },
+ {
+  "shot": 7,
+  "take": "A",
+  "end": 15.7,
+  "what": "low angle push: he looks up at the empty sky, shakes head on 'Not once'",
+  "sfx": "pop on 'once'",
+  "grade": "off"
+ },
+ {
+  "shot": 8,
+  "take": "R",
+  "end": 18.9,
+  "what": "he walks up to the dark lantern, turns and points (camera on the far side of the pointing arm)",
+  "sfx": "footsteps",
+  "grade": "off"
+ },
+ {
+  "shot": 9,
+  "take": "A",
+  "end": 20.7,
+  "what": "waiting: wide lateral dolly past lantern and friend",
+  "sfx": "whoosh",
+  "grade": "off"
+ },
+ {
+  "shot": 10,
+  "take": "R",
+  "end": 22.5,
+  "what": "he turns and points at the lantern ('broken?'); push-in from the far side of the arm",
+  "sfx": "pop on 'broken'",
+  "grade": "off"
+ },
+ {
+  "shot": 11,
+  "take": "A",
+  "end": 24.2,
+  "what": "close on his face, he nods ('wait'); push-in",
+  "sfx": "whoosh",
+  "grade": "off"
+ },
+ {
+  "shot": 12,
+  "take": "A",
+  "end": 27.4,
+  "what": "he paces back and forth; slow orbit",
+  "sfx": "footsteps + clock ticks",
+  "grade": "off"
+ },
+ {
+  "shot": 13,
+  "take": "B",
+  "end": 29.7,
+  "what": "lantern flickers awake; orbit",
+  "sfx": "ding, riser starts",
+  "grade": "on"
+ },
+ {
+  "shot": 14,
+  "take": "R",
+  "end": 31.8,
+  "what": "low angle: he turns and points, the lantern pops on, sky above; face, light and sky in frame",
+  "sfx": "riser peak, impact + chime",
+  "grade": "on"
+ },
+ {
+  "shot": 15,
+  "take": "B",
+  "end": 34.1,
+  "what": "tilt down from the snowy sky to him looking up",
+  "sfx": "sparkle + swell",
+  "grade": "on"
+ },
+ {
+  "shot": 16,
+  "take": "B",
+  "end": 35.9,
+  "what": "he cheers in the snow; orbit",
+  "sfx": "whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 17,
+  "take": "B",
+  "end": 37.6,
+  "what": "wide crane up over the garden in snow",
+  "sfx": "whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 18,
+  "take": "B",
+  "end": 39.5,
+  "what": "close on his face in the snow; push-in",
+  "sfx": "-",
+  "grade": "on"
+ },
+ {
+  "shot": 19,
+  "take": "B",
+  "end": 41.7,
+  "what": "he looks up; camera tilts up into the falling snow",
+  "sfx": "sparkle",
+  "grade": "on"
+ },
+ {
+  "shot": 20,
+  "take": "C",
+  "end": 44.4,
+  "what": "he laughs in the snow; pull-back",
+  "sfx": "whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 21,
+  "take": "C",
+  "end": 46.5,
+  "what": "lantern glowing in the snow; rising orbit",
+  "sfx": "chime",
+  "grade": "on"
+ },
+ {
+  "shot": 22,
+  "take": "C",
+  "end": 49.0,
+  "what": "push toward him, he waves at the camera",
+  "sfx": "whoosh",
+  "grade": "on"
+ },
+ {
+  "shot": 23,
+  "take": "C",
+  "end": 51.25,
+  "what": "final crane up and back over the snowy garden",
+  "sfx": "chime tail",
+  "grade": "on"
+ }
+]

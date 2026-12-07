@@ -1,0 +1,577 @@
+{
+ "id": "vos_probe1",
+ "channel": "last_signal",
+ "classification": "fiction",
+ "format": "dilemma_you",
+ "title": "The Confession",
+ "part": 1,
+ "logline": "Two strangers in separate rooms confess, word for word, to a fire that hasn't happened yet. They say only they can stop it, if you let them go.",
+ "hud": {
+  "title": "THE CONFESSION",
+  "sub": "PART 1 \u00b7 PRECINCT 9"
+ },
+ "set": "interrogation",
+ "highlight": "#ffd23f",
+ "exposure": 0.45,
+ "cam_fill": 60,
+ "cast": {
+  "you": {
+   "look": {
+    "skin": "#b97a56",
+    "top": "#2a3346",
+    "bottom": "#26272c",
+    "hair": "#2a1c14",
+    "hair_style": "short"
+   },
+   "tag": "YOU",
+   "tag_color": "#3fd0c9"
+  },
+  "eli": {
+   "look": {
+    "skin": "#e6c0a0",
+    "top": "#6d7680",
+    "bottom": "#33363d",
+    "hair": "#c9a96a",
+    "hair_style": "short"
+   },
+   "tag": "ELI",
+   "tag_color": "#ffd23f"
+  },
+  "june": {
+   "look": {
+    "skin": "#8d5a3d",
+    "top": "#3f6b4c",
+    "bottom": "#2a2c33",
+    "hair": "#141418",
+    "hair_style": "long",
+    "height": 0.96
+   },
+   "tag": "JUNE",
+   "tag_color": "#7ad7ff"
+  }
+ },
+ "setup": {
+  "you": [
+   {
+    "act": "place",
+    "at": "corridor_left",
+    "heading": 90
+   }
+  ],
+  "eli": [
+   {
+    "act": "place",
+    "at": "a_sus",
+    "heading": 0,
+    "posture": "sit_table"
+   }
+  ],
+  "june": [
+   {
+    "act": "place",
+    "at": "b_sus",
+    "heading": 0,
+    "posture": "sit_table"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "vo": "Two strangers walk into your station at midnight... and confess to the *same* crime.",
+   "clock": "12:03 AM",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "whoosh@0.1"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     0.0,
+     0.7,
+     9.6
+    ],
+    "pos2": [
+     0.0,
+     0.7,
+     8.6
+    ],
+    "look": [
+     0.0,
+     0.71,
+     0.0
+    ],
+    "lens": 26,
+    "roll": 90,
+    "roll2": 90,
+    "fill": 0.0
+   },
+   "do": [
+    {
+     "t": 0.3,
+     "who": "you",
+     "act": "walk",
+     "to": "corridor_mid",
+     "speed": 0.9
+    }
+   ],
+   "tags": {
+    "eli": "ROOM A \u00b7 ELI",
+    "june": "ROOM B \u00b7 JUNE",
+    "you": "YOU"
+   }
+  },
+  {
+   "vo": "Separate rooms. They've never met. Their stories match *word for word.*",
+   "amb": [
+    "hum"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     -0.55,
+     0.45,
+     1.7
+    ],
+    "pos2": [
+     -0.75,
+     0.6,
+     1.6
+    ],
+    "look": "eli.head",
+    "lens": 30
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "eli",
+     "act": "look",
+     "at": "a_mirror@1.4",
+     "dur": 2.0
+    }
+   ],
+   "ui": [
+    {
+     "t": 1.6,
+     "type": "card",
+     "title": "100% MATCH",
+     "sub": "two confessions \u00b7 zero contact",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "vo": "A fire. The Hollis Street bridge. Tomorrow at *nine fourteen.*",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "stinger@0.2"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     1.85,
+     1.35,
+     1.3
+    ],
+    "pos2": [
+     1.82,
+     1.5,
+     1.28
+    ],
+    "look": "june.head",
+    "lens": 36
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "june",
+     "act": "gesture",
+     "g": "lean_in",
+     "dur": 3.0
+    }
+   ],
+   "ui": [
+    {
+     "t": 0.4,
+     "type": "card",
+     "style": "date",
+     "title": "Hollis St. Bridge \u00b7 tomorrow 9:14 PM",
+     "y": 470
+    }
+   ]
+  },
+  {
+   "vo": "You check. The bridge is fine. No threats. *Nothing* planned.",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "phone@0.2"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     1.6,
+     -1.4,
+     1.6
+    ],
+    "pos2": [
+     1.3,
+     -1.35,
+     1.55
+    ],
+    "look": "you.head",
+    "lens": 34
+   },
+   "do": [
+    {
+     "t": 0.1,
+     "who": "you",
+     "act": "gesture",
+     "g": "phone",
+     "dur": 3.0
+    },
+    {
+     "t": 0.0,
+     "who": "you",
+     "act": "face",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "vo": "So you sit down across from Eli, and ask how he *knows.*",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "creak@0.2",
+    "footsteps@0.6"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     -1.1,
+     0.1,
+     2.3
+    ],
+    "pos2": [
+     -1.25,
+     0.25,
+     2.1
+    ],
+    "look": [
+     -1.7,
+     1.6,
+     0.9
+    ],
+    "lens": 26
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "you",
+     "act": "walk",
+     "path": [
+      "a_door_out",
+      "a_door_in",
+      "a_det"
+     ],
+     "speed": 1.2
+    },
+    {
+     "t": 0.3,
+     "who": "you",
+     "act": "turn",
+     "face": "a_sus"
+    },
+    {
+     "t": 3.2,
+     "who": "you",
+     "act": "posture",
+     "to": "sit_table",
+     "dur": 0.8
+    },
+    {
+     "t": 0.0,
+     "who": "you",
+     "act": "face",
+     "expr": "neutral"
+    },
+    {
+     "t": 1.0,
+     "who": "eli",
+     "act": "look",
+     "at": "you"
+    }
+   ],
+   "doors": [
+    {
+     "t": 0.0,
+     "door": "a",
+     "open": 100,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "vo": "Because we already watched it burn. *Twice.*",
+   "voice": "am_adam",
+   "speed": 0.92,
+   "amb": [
+    "hum"
+   ],
+   "hold": 0.7,
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     -1.55,
+     1.5,
+     1.22
+    ],
+    "pos2": [
+     -1.6,
+     1.62,
+     1.2
+    ],
+    "look": "eli.head",
+    "lens": 38
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "eli",
+     "act": "look",
+     "at": "cam"
+    },
+    {
+     "t": 0.0,
+     "who": "eli",
+     "act": "face",
+     "expr": "blank"
+    }
+   ],
+   "tags": {
+    "eli": "ELI"
+   }
+  },
+  {
+   "vo": "Down the hall, June says the same thing. Then she adds *one more* line.",
+   "amb": [
+    "hum"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     3.15,
+     0.25,
+     2.35
+    ],
+    "pos2": [
+     3.05,
+     0.35,
+     2.2
+    ],
+    "look": "june.head",
+    "lens": 26
+   },
+   "do": [
+    {
+     "t": 0.3,
+     "who": "june",
+     "act": "gesture",
+     "g": "arms_crossed"
+    }
+   ],
+   "tags": {
+    "june": "JUNE"
+   }
+  },
+  {
+   "vo": "Keep us here, and nobody stops it. Let us go... and *we* will.",
+   "voice": "af_sarah",
+   "speed": 0.92,
+   "amb": [
+    "hum"
+   ],
+   "hold": 0.6,
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     1.85,
+     1.52,
+     1.22
+    ],
+    "pos2": [
+     1.82,
+     1.65,
+     1.2
+    ],
+    "look": "june.head",
+    "lens": 38
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "june",
+     "act": "look",
+     "at": "cam"
+    },
+    {
+     "t": 0.0,
+     "who": "june",
+     "act": "face",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "vo": "You can hold them for twenty-four hours. The fire is in *twenty-one.*",
+   "clock": "12:14 AM",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "clock@0.0"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     0.0,
+     0.7,
+     8.8
+    ],
+    "pos2": [
+     0.0,
+     0.7,
+     7.4
+    ],
+    "look": [
+     0.0,
+     0.71,
+     0.0
+    ],
+    "lens": 26,
+    "roll": 90,
+    "roll2": 90,
+    "fill": 0.0
+   },
+   "ui": [
+    {
+     "t": 0.3,
+     "type": "timer",
+     "label": "until the fire",
+     "start_s": 75600,
+     "rate": -1,
+     "y": 760
+    }
+   ],
+   "tags": {
+    "eli": "ELI",
+    "june": "JUNE",
+    "you": "YOU"
+   }
+  },
+  {
+   "vo": "If they're lying, you just freed two *arsonists.*",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "heartbeat@0.2"
+   ],
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     -1.6,
+     1.45,
+     1.15
+    ],
+    "pos2": [
+     -1.65,
+     1.6,
+     1.15
+    ],
+    "look": "eli.eyes",
+    "lens": 45
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "eli",
+     "act": "face",
+     "expr": "smile"
+    },
+    {
+     "t": 0.4,
+     "who": "eli",
+     "act": "tilt",
+     "amount": 0.25
+    }
+   ]
+  },
+  {
+   "vo": "If they're telling the *truth...*",
+   "amb": [
+    "hum"
+   ],
+   "sfx": [
+    "stinger@0.3"
+   ],
+   "min_dur": 2.8,
+   "cam": {
+    "type": "fixed",
+    "pos": [
+     1.8,
+     1.45,
+     1.15
+    ],
+    "pos2": [
+     1.8,
+     1.62,
+     1.15
+    ],
+    "look": "june.eyes",
+    "lens": 45
+   },
+   "do": [
+    {
+     "t": 0.0,
+     "who": "june",
+     "act": "freeze"
+    },
+    {
+     "t": 0.0,
+     "who": "june",
+     "act": "face",
+     "expr": "blank"
+    },
+    {
+     "t": 0.0,
+     "who": "june",
+     "act": "end_gesture",
+     "g": "arms_crossed"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "question": "Do you let them go?",
+  "next": "PART 2"
+ },
+ "date": "2026-11-12",
+ "fingerprint": {
+  "premise": "two strangers in separate rooms confess word for word to a fire that has not happened yet",
+  "twist": "they claim they have watched it burn twice and only they can stop it if released",
+  "setting": "police interrogation rooms at night",
+  "structure": "second-person dilemma, part 1 cliffhanger"
+ },
+ "rights": {
+  "script": "original, written for Night Reel Films",
+  "visuals": "procedural 3D built and rendered locally in Blender 4.5 (GPL tool; output owned by us), no third-party assets",
+  "audio": "narration and character voices: Chatterbox TTS (MIT) conditioned on our own Kokoro (Apache-2.0) voice clips; music and sound effects generated procedurally"
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "frost-patch-garden",
+  "round": 3,
+  "reviewed_at": "2026-12-06",
+  "reviewer": "CEO (general-purpose agent running docs/ceo-agent.md, with the hands-on rule)",
+  "artifact": "Roblox Studio place 108814420132722 (universe 10779994829, private test experience), cloud version 34",
+  "sha256": "n/a (Roblox place, cloud version 34)",
+  "verdict": "CHANGES",
+  "owner_notes_answered": [{"note": "there's no game", "answered": true, "evidence": "Fresh save, earned by play: hint chain plant -> growing -> ripe -> sell -> shed nudge; 3 loops (60, 80, 36 coins); Watering Can + Bigger Basket bought; rejoin kept coins/basket/unlocks; after /coins both gates, Frost Carrot, Glowberry, Grove Keeper."}],
+  "fixes": [
+    {"severity": "must", "where": "DataStore key player_446465673", "problem": "Review progress saved (coins 301, both sections, 2 upgrades).", "fix": "Reset to nil after review."},
+    {"severity": "must", "where": "ShedPanel.Close vs chat (moved top-right in round 3)", "problem": "On narrow screens the chat input covers the X; X, E, Escape and walking away do not close the panel; new player stuck at first upgrade.", "fix": "Keep Close clear of chat on all sizes; also close on walk-away (>12 studs), E again, Escape."},
+    {"severity": "must", "where": "Map edge", "problem": "Terrain ends at 256; no barriers; +z hill climbable, fell off at z 258.", "fix": "Invisible walls inside the hill ring (~200 studs) or slope limit/extended terrain."},
+    {"severity": "should", "where": "Toast vs ShedPanel", "problem": "Toasts hidden behind the panel.", "fix": "Toast above panels."},
+    {"severity": "should", "where": "Hub CentreTree", "problem": "Camera jammed into the avatar at stall and shed.", "fix": "Move tree, CanQuery false on foliage, or give 12+ studs behind."},
+    {"severity": "should", "where": "Bed prompts vs gate", "problem": "E acts on a neighbouring bed or a bed instead of the gate.", "fix": "Bed prompt range ~5; gate prompt wins nearby."},
+    {"severity": "should", "where": "Hints after first upgrade / rejoin", "problem": "No next goal.", "fix": "Persistent next-goal hint."},
+    {"severity": "should", "where": "Shed prompt facing", "problem": "Not shown when camera faces away.", "fix": "Camera space fix; optional short-range prompt."},
+    {"severity": "should", "where": "Narrow HUD", "problem": "HUD + banner + seed bar ~60% of screen in a squall.", "fix": "Compact HUD on narrow screens."},
+    {"severity": "should", "where": "Console 203785492", "problem": "3 lines per session.", "fix": "Confirm plugin source or remove."}
+  ],
+  "blocked_on_owner": ["Set server size to 6 (Players.MaxPlayers=60)."],
+  "hands_on": {
+    "minutes": 20,
+    "did": ["fresh-save spawn, hint readable within 30 s", "3 core loops sold 60/80/36", "bought Watering Can and Bigger Basket; clicked all grey Buy buttons", "shed X tested with listeners; chat cause confirmed", "seed bar all 3 + keys", "Holly Row confirm/Unlock/Not now", "stall walk-in tests", "map edges: west blocks, +z falls off", "rejoin x2", "after hands-on: /coins, both gates, Glowberry, Grove Keeper", "console each session"],
+    "felt_wrong": ["spawn camera faces away from beds; guide beam faint", "shed panel cannot be closed on narrow screen", "toasts hidden behind panel", "camera jammed at stall/shed", "E picks the wrong bed or a bed instead of the gate", "no goal hint after first upgrade", "steep price jumps with no hint", "fell off the map edge", "narrow-screen HUD covers most of view", "Studio 30 s squalls make pacing faster than live"]
+  },
+  "checks_run": ["fresh-save load coins=0", "live hint chain", "3 sell loops", "2 upgrades", "shed Close listeners + rect measure", "seed bar", "gate dialog", "stall wedge test", "map edge walks + terrain raycasts + barrier search (0)", "rejoin x2", "console x3", "MaxPlayers 60", "2 video_capture clips as contact sheets", "ended in Edit"],
+  "not_checked": ["wide landscape viewport", "live 180 s squall pacing", "east/full south edges", "videos at full speed", "audio by ear", "2 players", "real phone", "Glowberry glow lit", "other plots' greenhouses"]
+}

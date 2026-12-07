@@ -1,0 +1,59 @@
+{
+  "slug": "stopwatch",
+  "round": 3,
+  "artifact": "C:\\Users\\alber\\VentureOS\\work\\videos\\stopwatch\\stopwatch.mp4",
+  "sha256": "3dcd37e10e4fd8c17fe866ec51679797d850317729742bbc9d16716087950199",
+  "verdict": "CHANGES",
+  "owner_notes_answered": [
+    {"note": "slides video: \"horrible, video talks by it self\"", "answered": true, "evidence": "This is an animated 3D story. Scene detection finds 33 changes in 58.7 s. The engraving stretch is now three moving shots: a hand turns the watch over (49.17-50.70), a push-in with a glint (50.70-52.23), and the old hero's eyes widening (52.23-54.53). gemini-3.6-flash reports no static hold over 3 s."},
+    {"note": "toon-3D film: \"almost the main target but voices and stuff need a lot of improvement\"", "answered": false, "evidence": "Voices are answered. gemini-3.6-flash counts 6 distinct voices (narrator plus boss, kid, lady, girl and the whisper) and calls all of them expressive. The music changes section by section: score.mp3 loses all energy above 5 kHz after 39 s (-35.3 dB at 34-38.5 s, then -78.5 dB at 39.5-48.5 s), so the drums drop out for the piano section. The ambience part of 'stuff' is still missing to a listener. gemini-3.6-flash (whole file) and gemini-3.5-flash-lite (6-24 s clip, asked about the narration gaps specifically) both say they hear no street, no office, no typing and no phone."},
+    {"note": "Roblox promo: \"voice sounds a lot robotic, needs more characters, more everything, needs to be like the example shown reels\"", "answered": true, "evidence": "Five speaking characters, each with a talking close-up and a coloured caption. gemini-3.6-flash reports every voice as lively and expressive, in the style of a modern 3D-animation short. This meets reference format B (narrator plus 3-5 character voices)."}
+  ],
+  "fixes": [
+    {"severity": "must", "where": "Ambience across the whole mix, especially the bus (16.8-18.1 s), office (19.5-22.7 s) and kid (25.3-26.6, 29.2-32.2 s) stretches, plus every unfreeze (8.74, 16.84, 19.48, 25.34, 29.19, 38.98, 44.50 s)", "problem": "The amb2 beds are in the render: the stem correlates with the mix in every bed-on stretch, and the correlation with the stem shifted 1 s is about 0. But nothing that can hear finds them. gemini-3.6-flash on the whole file and flash-lite on 6-24 s both report no environmental sound. The freeze contrast also fails in the mix. In bed_check.py --mix, the 1-4 kHz level drops at six of the seven unfreezes (-0.9 to -4.7 dB), when the returning bed should raise it. In 1 s windows after each click, the mix changes -1.1, -4.8, +7.1, -1.5, -8.4 and -3.6 dB, which is not a consistent quiet. The beds already sit about 9.3 dB under the narrator at stem level, as round 2 asked, and the music still masks them. Right now the freeze is heard through the freeze SFX and the cut-off boss and lady lines, not through the world going quiet.", "fix": "1) Set the bed level against the ducked music, not against the voice. In the 1-4 kHz band the bed should be at or above the ducked music during street and office stretches. 2) Add spot events at SFX level in the narration gaps and on each unfreeze, so the world comes back with a sound: a car passing at 8.74, a bike bell at 25.34, a phone ring at 19.6, a typing burst at 21-22, voices or a horn at 38.98 and 44.50. 3) On each freeze, also drop the music: duck it about 10 dB or low-pass it to about 800 Hz until the unfreeze. This is the 'sudden cut to silence' in docs/video-reference-style.md. 4) Acceptance on the final mix, not the stem: 1 s after each click is 6 dB or more below 1 s before it (1-4 kHz); 1 s after each unfreeze is 6 dB or more above the frozen second; and a Gemini read names the street and the office without being prompted."}
+  ],
+  "blocked_on_owner": [
+    "Narrator voice rights: the narrator is the voice set as ELEVENLABS_VOICE_ID, a clone named 'Rblx' of unknown origin. Only the owner can confirm it is their own clone or one licensed for commercial use. If not, approve swapping to an ElevenLabs premade or library voice with commercial rights.",
+    "Originality call: the producer found a similar Snapchat Spotlight Roblox story of 2026-10-27 (bought hours, ending on an old man in a shop-window reflection). Ours differs: each freeze costs a year, the story is built around good deeds, the twist is turning the crown back and it ends young. It does share the reflection-aging beat (9-11 s). The owner decides whether that is distinct enough."
+  ],
+  "hands_on": {
+    "minutes": 6,
+    "did": [
+      "Viewed a frame every 1 s across the whole 58.7 s, in order (three 20-frame sheets)",
+      "Viewed 3 fps tiles of the new engraving stretch (48.5-57 s) and kid_cu (28.9-32.5 s)",
+      "Checked the crown macro at 10 fps (54.4-55.6 s)",
+      "Ran gemini-3.6-flash on the whole file with sound (3.8-flash returned 503)",
+      "Ran gemini-3.5-flash-lite on 6-24 s, asked about the narration gaps at 8.4-8.7 and 13.9-14.4 s and the office at 19.5-22.7 s"
+    ],
+    "felt_wrong": [
+      "The hook still lands at 0-3 s (25 to red 85 YRS). I would keep watching past 2 s and past 10 s.",
+      "The twist now plays as a mini-sequence: hand flips the watch, glint on the engraving, eyes go wide. That holds attention; the 5 s slide from round 2 is gone.",
+      "kid_cu now shows the kid's open mouth on 'Whoa' and 'How', and the shot is 2.97 s.",
+      "The crown arc's arrow head stays inside the frame at the right edge.",
+      "The sound still feels like a studio, not a street: voices, music and SFX only. The freezes read through the visuals, the freeze SFX and the cut-off lines, not through the world going quiet.",
+      "No face ghost on the rewind swap. The loop back to 'I'm 25' is clean (gemini-3.6-flash agrees)."
+    ]
+  },
+  "checks_run": [
+    "sha256 of the artifact and of the i-x20 output/stopwatch.mp4 (both 3dcd37e1...0199)",
+    "ffprobe: h264 1080x1920 30 fps 58.70 s; AAC 58.71 s",
+    "ebur128: -14.1 LUFS integrated, -2.8 dBFS true peak, LRA 4.1 LU",
+    "Scene detection (threshold 0.25): 33 changes, including 49.17, 50.70, 52.23 and 54.53 s",
+    "Frame review: 1 fps sheets, 3 fps tiles of the ending and kid_cu, 10 fps tile of the crown",
+    "Maker's bed_check.py --mix output/stopwatch.mp4 (read-only): stem PASS; mix deltas recorded",
+    "Own script in the system temp folder: 1 s windows before and after each click in 1-4 kHz and 250 Hz-8 kHz, final mix against the amb2 stem",
+    "Correlation of the amb2 stem with the final mix per stretch, against a null with the stem shifted 1 s (used only to prove the beds are in the render)",
+    "score.mp3 loudness and energy above 5 kHz either side of 39 s; music_plan.json read",
+    "gemini-3.6-flash analyze_video on the whole file (3.8-flash and 4-hydrogen returned 503)",
+    "gemini-3.5-flash-lite analyze_video on 6-24 s about the ambience",
+    "Read: ceo_review_r2 findings, report.md Round 3 section, build_timeline.py bed section, bed_check.py"
+  ],
+  "not_checked": [
+    "Human listening: audio verdicts are Gemini plus measured proxies only",
+    "gemini-3.8-flash: still 503 or locked on this server, so the best audio read was 3.6-flash",
+    "The ambience share of the mix as one number: the correlation gain changed sign between stretches, so I did not use it as a level",
+    "Real-time playback in a live player",
+    "Frame-exact caption sync",
+    "Originality search of my own"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "frost-patch-garden",
+  "round": 4,
+  "reviewed_at": "2026-12-06",
+  "reviewer": "CEO (general-purpose agent running docs/ceo-agent.md, with the hands-on rule)",
+  "artifact": "Roblox Studio place 108814420132722 (universe 10779994829, private test experience), cloud version 38",
+  "sha256": "n/a (Roblox place, cloud version 38)",
+  "verdict": "PASS",
+  "pass_means": "ready for the owner to decide; not approved to publish",
+  "owner_notes_answered": [{"note": "there's no game", "answered": true, "evidence": "Fresh save, earned by play: spawn camera faces beds, plant hint; 4 beds planted/harvested, sold 40, Watering Can bought (15 -> 12 s), next-goal hint 'Next: Bigger Basket 60'; second loop sold 48; rejoin kept coins 48 and the upgrade. Holly Row and Greenhouse verified in round 3."}],
+  "fixes": [
+    {"severity": "must", "where": "DataStore key player_446465673", "problem": "Review progress saved (coins 48, Watering Can, a planted bed).", "fix": "Reset to nil after review."},
+    {"severity": "should", "where": "ShedPanel X on narrow screens", "problem": "26x26 px, small for touch.", "fix": "~40 px; bottom Close works."},
+    {"severity": "should", "where": "Squall banner on narrow screens", "problem": "Covers mid-screen ~3 s at each squall start.", "fix": "HUD line only or smaller banner."},
+    {"severity": "should", "where": "Console 203785492", "problem": "3 lines per session.", "fix": "Confirm plugin source or remove."}
+  ],
+  "blocked_on_owner": ["Set server size to 6 (Game Settings > Places > Max Players); 60 at last read."],
+  "hands_on": {
+    "minutes": 11,
+    "did": ["fresh-save spawn at 350x552: camera faces beds, plant hint", "loop 1: 4 beds, E hit the intended bed, sold 40", "stall and shed camera normal", "bought Watering Can; bought/reject toasts readable above panel", "closed shed 5 ways (X, bottom Close, E again, walk-away 12.46, Escape) with listeners", "next-goal hint after upgrade", "Holly Row gate prompt wins with camera facing beds; Not now closes", "edge escape in 5 directions blocked at r 199.7", "narrow squall banner ~3 s then slides off", "loop 2 sold 48", "rejoin coins 48, upgrade kept", "pathfinding corner at stall crates: walked out without jumping"],
+    "felt_wrong": ["shed X small on phone width", "goal hint replaces 'sell your harvest' after tutorial (minor)", "squall banner briefly covers mid-screen", "Studio 30 s squalls make pacing faster than live"]
+  },
+  "checks_run": ["Edit at start, correct universe/place", "fresh save coins 0", "spawn camera dot 0.97", "2 sell loops, 1 upgrade, toasts", "5 shed close paths with listeners", "chat does not overlap panel buttons", "gate vs bed prompts", "edge walls 5 directions", "squall banner positions", "rejoin persistence", "console session 2 clean (no FrostPatch errors)", "2 video_capture clips as contact sheets", "ended in Edit"],
+  "not_checked": ["session-1 console", "east/north-east edges", "gate dialog close via E/walk-away/Escape", "gamepad B", "wide landscape viewport", "Holly Row/Greenhouse re-play on v38", "live 180 s squall pacing", "2 players", "real phone", "audio by ear", "MaxPlayers re-read"]
+}

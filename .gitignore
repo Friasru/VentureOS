@@ -1,0 +1,21 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local databases (app data, smoke tests)
+*.db
+*.db-*
+work/*-smoke/
+
+# Large media: keep reports, scripts and post.json, not the renders
+work/videos/**/*.mp4
+
+# Secrets and local settings
+.env
+.env.local
+.env.*.local
+.claude/settings.local.json
+
+# Separate git repository (Cozy Garden Co-op project)
+work/roblox/garden-grove-studio-cozy-garden-co-op/

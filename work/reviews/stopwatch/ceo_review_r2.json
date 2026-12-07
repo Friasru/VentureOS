@@ -1,0 +1,30 @@
+{
+  "slug": "stopwatch",
+  "round": 2,
+  "artifact": "C:\\Users\\alber\\VentureOS\\work\\videos\\stopwatch\\stopwatch.mp4",
+  "sha256": "e32ac64f350d4157b8a23de5e62932032fb9c434555f76b43dc9d820331ba236",
+  "verdict": "CHANGES",
+  "owner_notes_answered": [
+    {"note": "slides video: \"horrible, video talks by it self\"", "answered": true, "evidence": "Animated 3D story: 27 shots in 58.7 s (about 2.2 s per shot), with motion in nearly every shot. Exception: the engraving hold at 49.2-54.5 s."},
+    {"note": "toon-3D film: \"almost the main target but voices and stuff need a lot of improvement\"", "answered": false, "evidence": "Voices are much better: 5 character lines and a narrator with emotion per act. Music now changes by section. But the street and office beds are about 90% sub-250 Hz rumble and cannot be heard in the mix; Gemini reported no ambience on both runs."},
+    {"note": "Roblox promo: \"voice sounds a lot robotic, needs more characters, more everything, needs to be like the example shown reels\"", "answered": true, "evidence": "5 speaking characters, each with a talking close-up and a coloured caption, which meets format B (narrator plus 3-5 voices). Gemini lite still calls the narrator synthetic but with a dynamic shorts cadence."}
+  ],
+  "fixes": [
+    {"severity": "must", "where": "build_timeline.py beds STREET, OFFICE, WALK; studio/public/stopwatch/amb/street.wav, office.wav", "problem": "The ambience cannot be heard. The beds sit about -36 dB at 250 Hz-4 kHz and about -60 dB above 4 kHz. Bed-on and frozen windows measure the same, so the click-to-silence contrast cannot be heard.", "fix": "Replace the beds with ones that have mid and high detail (traffic hiss, voices, birds; typing, phone ring, AC hum with highs). Raise them 6-8 dB to about 10-12 dB under the voice. Confirm the 1-4 kHz level changes at every click and unfreeze. Add heel clicks in the mids to the footsteps."},
+    {"severity": "must", "where": "49.2-54.5 s words + engrave", "problem": "5.4 s near-static engraving hold with no cut, at the twist. It reads as a text slide.", "fix": "Split into at least three shots of 1.5-2 s: the old hero turns the watch over (hand in frame); a moving push-in on the engraving with a glint sweep; the old hero's eyes widen on 'backwards'; then the crown macro."},
+    {"severity": "should", "where": "29.2-32.45 s kid_cu", "problem": "The hero's head covers most of the speaking kid's face; the shot runs 3.26 s.", "fix": "Swing the camera about 30 degrees or move the kid's head clear so his mouth shows. Trim to 3.0 s or less."},
+    {"severity": "should", "where": "54.54-55.44 s crown macro", "problem": "The arrow head leaves the frame at the top.", "fix": "Pull back about 10% or move the arc down so the counter-clockwise arrow head stays in frame."},
+    {"severity": "should", "where": "38.98-42.08 s girl", "problem": "3.1 s, just over the ceiling.", "fix": "Trim 0.1-0.2 s, or leave it."}
+  ],
+  "blocked_on_owner": [
+    "Narrator voice rights: the narrator is ELEVENLABS_VOICE_ID, a clone named 'Rblx' of unknown origin. The owner must confirm it is their own clone or licensed for commercial use, or approve a swap to an ElevenLabs premade or library voice with commercial rights.",
+    "Originality call: a similar Snapchat Spotlight Roblox story from 2026-10-27 (bought hours, ending on an old man in a shop-window reflection). Ours differs in the per-freeze cost, the good deeds and the crown-reversal ending, but shares the reflection-aging beat at 9-11 s. The owner decides."
+  ],
+  "hands_on": {
+    "minutes": 6,
+    "did": ["1 fps frames across the whole 58.7 s, in order", "3 fps tiles of the catch, purse and twist", "10 fps crown macro; every frame of the rewind swap", "Two Gemini watch-throughs with sound (flash-lite fallback)"],
+    "felt_wrong": ["Hook works; would keep watching", "The middle no longer feels like a list", "The purse shot reads now", "The sound world feels thin: no audible street or office", "Attention dropped at the 5 s gold engraving disc", "In kid_cu the speaking kid is hidden behind the hero", "The loop is clean"]
+  },
+  "checks_run": ["sha256 match", "ffprobe 1080x1920 30 fps 58.70 s, AAC 58.71 s", "ebur128 -14.3 LUFS, -2.7 dBFS true peak, LRA 4.6", "scene detection: 30 changes, none from 49.17 to 54.53 s", "shot list from CLIPS", "1, 3 and 10 fps frame review", "narration pace per take 2.69-3.72 words/s", "band-split loudness of the beds and of the mix windows", "score and voiceover loudness", "Gemini analyze_video x2 (flash-lite fallback; other models 503)"],
+  "not_checked": ["Human listening", "Full-quality Gemini read (only flash-lite answered)", "Character voices checked file by file", "Real-time playback", "Frame-exact caption sync", "Own originality search", "No pipeline brief in work/briefs"]
+}

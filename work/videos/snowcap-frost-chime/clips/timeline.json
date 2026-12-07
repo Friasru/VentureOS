@@ -1,0 +1,241 @@
+{
+ "total": 54.84040816326531,
+ "spans": [
+  [
+   0.25,
+   4.019795918367347
+  ],
+  [
+   4.919795918367347,
+   9.08732426303855
+  ],
+  [
+   9.537324263038549,
+   13.073560090702948
+  ],
+  [
+   13.973560090702948,
+   14.998956916099774
+  ],
+  [
+   15.448956916099773,
+   16.98968253968254
+  ],
+  [
+   17.43968253968254,
+   18.849342403628118
+  ],
+  [
+   19.299342403628117,
+   20.046643990929706
+  ],
+  [
+   20.496643990929705,
+   23.069523809523808
+  ],
+  [
+   23.969523809523807,
+   25.55333333333333
+  ],
+  [
+   26.00333333333333,
+   27.448866213151923
+  ],
+  [
+   27.898866213151923,
+   29.09600907029478
+  ],
+  [
+   29.54600907029478,
+   32.51480725623582
+  ],
+  [
+   32.96480725623582,
+   34.53945578231292
+  ],
+  [
+   35.83945578231292,
+   36.40752834467119
+  ],
+  [
+   36.857528344671195,
+   38.128231292517
+  ],
+  [
+   38.578231292517,
+   41.60952380952381
+  ],
+  [
+   42.05952380952381,
+   43.35199546485261
+  ],
+  [
+   43.80199546485261,
+   44.797369614512476
+  ],
+  [
+   45.697369614512475,
+   48.12916099773243
+  ],
+  [
+   48.57916099773243,
+   50.15621315192744
+  ],
+  [
+   50.60621315192744,
+   53.24077097505669
+  ]
+ ],
+ "shots": [
+  {
+   "shot": 1,
+   "src": "play_snowfall_during_flurry.png",
+   "crop": "533x947+700+0",
+   "motion": "in",
+   "start": 0.0,
+   "end": 4.47,
+   "frames": 134,
+   "first_line": "In this garden, it only snows when someone rings the lantern."
+  },
+  {
+   "shot": 2,
+   "src": "edit_closeup_lantern_trigger.png",
+   "crop": "400x711+755+0",
+   "motion": "in",
+   "start": 4.47,
+   "end": 9.31,
+   "frames": 145,
+   "first_line": "One ring, and snow falls over the whole garden for twenty seconds."
+  },
+  {
+   "shot": 3,
+   "src": "edit_closeup_lantern_trigger.png",
+   "crop": "450x800+730+88",
+   "motion": "down",
+   "start": 9.31,
+   "end": 13.52,
+   "frames": 127,
+   "first_line": "Then the lantern rests, and nobody can ring it for a while."
+  },
+  {
+   "shot": 4,
+   "src": "play_beside_lantern_before_ring.png",
+   "crop": "420x747+830+250",
+   "motion": "in",
+   "start": 13.52,
+   "end": 17.21,
+   "frames": 110,
+   "first_line": "This is my friend."
+  },
+  {
+   "shot": 5,
+   "src": "play_beside_lantern_before_ring.png",
+   "crop": "600x1067+720+0",
+   "motion": "out",
+   "start": 17.21,
+   "end": 20.27,
+   "frames": 92,
+   "first_line": "He had never seen the snow."
+  },
+  {
+   "shot": 6,
+   "src": "play_beside_lantern_before_ring.png",
+   "crop": "360x640+860+380",
+   "motion": "left",
+   "start": 20.27,
+   "end": 23.52,
+   "frames": 98,
+   "first_line": "And he showed up right after someone else rang it."
+  },
+  {
+   "shot": 7,
+   "src": "play_beside_lantern_before_ring.png",
+   "crop": "500x889+760+178",
+   "motion": "in",
+   "start": 23.52,
+   "end": 25.78,
+   "frames": 67,
+   "first_line": "So we waited by the lantern."
+  },
+  {
+   "shot": 8,
+   "src": "play_beside_lantern_before_ring.png",
+   "crop": "340x604+860+200",
+   "motion": "up",
+   "start": 25.78,
+   "end": 29.32,
+   "frames": 107,
+   "first_line": "He asked if it was broken."
+  },
+  {
+   "shot": 9,
+   "src": "edit_closeup_lantern_trigger.png",
+   "crop": "330x587+790+120",
+   "motion": "in",
+   "start": 29.32,
+   "end": 32.74,
+   "frames": 102,
+   "first_line": "Forty five seconds is a long time when you want snow."
+  },
+  {
+   "shot": 10,
+   "src": "play_beside_lantern_before_ring.png",
+   "crop": "330x587+870+330",
+   "motion": "in",
+   "start": 32.74,
+   "end": 35.19,
+   "frames": 74,
+   "first_line": "Then the lantern woke up again."
+  },
+  {
+   "shot": 11,
+   "src": "play_glow_closeup_during_flurry.png",
+   "crop": "480x853+1040+214",
+   "motion": "in",
+   "start": 35.19,
+   "end": 36.63,
+   "frames": 43,
+   "first_line": "He rang it."
+  },
+  {
+   "shot": 12,
+   "src": "play_snowfall_during_flurry.png",
+   "crop": "450x800+720+147",
+   "motion": "up",
+   "start": 36.63,
+   "end": 41.83,
+   "frames": 156,
+   "first_line": "And the snow came down."
+  },
+  {
+   "shot": 13,
+   "src": "play_glow_closeup_during_flurry.png",
+   "crop": "600x1067+690+0",
+   "motion": "in",
+   "start": 41.83,
+   "end": 43.58,
+   "frames": 52,
+   "first_line": "He did not say a word."
+  },
+  {
+   "shot": 14,
+   "src": "play_glow_closeup_during_flurry.png",
+   "crop": "420x747+750+0",
+   "motion": "up",
+   "start": 43.58,
+   "end": 45.25,
+   "frames": 50,
+   "first_line": "He just looked up."
+  },
+  {
+   "shot": 15,
+   "src": "play_snowfall_during_flurry.png",
+   "crop": "533x947+690+0",
+   "motion": "out",
+   "start": 45.25,
+   "end": 54.84,
+   "frames": 288,
+   "first_line": "In this garden, nobody owns the snow."
+  }
+ ]
+}

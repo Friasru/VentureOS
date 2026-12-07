@@ -1,0 +1,28 @@
+{
+  "slug": "frost-patch-garden",
+  "round": 1,
+  "reviewed_at": "2026-12-05",
+  "reviewer": "CEO (general-purpose agent running docs/ceo-agent.md)",
+  "artifact": "Roblox Studio place 108814420132722 (universe 10779994829, private test experience), cloud version 24",
+  "sha256": "n/a (Roblox place, cloud version 24)",
+  "verdict": "CHANGES",
+  "owner_notes_answered": [{"note": "there's no game", "answered": true, "evidence": "CEO played the full loop with real E presses, clicks and chat: plant, squall frosting (50%), harvest, sell 40 coins (3x12+4), shed nudge, Watering Can (15->12 s), /coins, Holly Row 750, Greenhouse 3000, Grove Keeper, frosted Glowberry sold 270, stop/restart persisted. First-session hints not seen (save had tutorialDone)."}],
+  "fixes": [
+    {"severity": "must", "where": "Hub.GardenShed roof/gables", "problem": "Gable wedges stick up through the roof like spikes; V-shaped hole in back gable.", "fix": "Rebuild gables flush under the ridge on both ends; check all four sides."},
+    {"severity": "must", "where": "GardenShed sign", "problem": "Text clipped, reads 'Garden Shea'.", "fix": "Wider board or TextScaled with padding."},
+    {"severity": "must", "where": "DataStore FrostPatchGarden_v1, owner's key", "problem": "Review playtest saved ~1.5k coins, both sections, tutorialDone.", "fix": "RemoveAsync player_<UserId> (Studio, test experience); show fresh save with 0 coins and 'Plant a Snowpea' hint."},
+    {"severity": "should", "where": "Market Stall awning, crates", "problem": "Awning floats above front posts; crates intersect each other and a post.", "fix": "Seat awning; space crates."},
+    {"severity": "should", "where": "Plot NameSign", "problem": "Long names overflow; subtitle never updates.", "fix": "TextScaled; show highest unlocked section."},
+    {"severity": "should", "where": "PlotService.assign / Main", "problem": "7th player gets only warn(), no plot.", "fix": "Graceful 'server full' message/kick or spectator toast."},
+    {"severity": "should", "where": "Sell toast", "problem": "'Sold 1 crops'.", "fix": "Singular when count is 1."},
+    {"severity": "should", "where": "Hint pill vs squall banner", "problem": "Overlap.", "fix": "Stack with a gap."},
+    {"severity": "should", "where": "Beds", "problem": "Avatar stands inside the crop.", "fix": "Taller collidable rim or prompt anchor at bed edge."},
+    {"severity": "should", "where": "Starlight Greenhouse", "problem": "Bare glass box; no visible Glowberry glow.", "fix": "Lights, plants, props; visible glow."},
+    {"severity": "should", "where": "Market Stall bins", "problem": "Empty.", "fix": "Fill with crop props."},
+    {"severity": "should", "where": "Harvest/Click sounds", "problem": "playing=false on first use.", "fix": "Preload or PlayLocalSound; re-check log."},
+    {"severity": "should", "where": "Console rbxassetid://203785492", "problem": "Type mismatch x3 every playtest, source unknown.", "fix": "Identify; remove if from the place."}
+  ],
+  "blocked_on_owner": ["Set server size to 6 (Game Settings > Places > Max Players); currently 60."],
+  "checks_run": ["8 edit-mode angles rendered", "full playtest with real input", "walk tests (no stuck spot found)", "both gates", "persistence stop/restart", "console read 3x (no FrostPatch errors)", "read PlotService.assign + Main", "video_capture 10.8 s + contact sheet", "ended in Edit mode"],
+  "not_checked": ["first-session hints on fresh save", "whether the ProximityPrompt E bubble draws on a real client (not in any capture)", "audio audibility (cannot hear)", "2-player test", "real progression time", "live 180 s squall interval", "Bigger Basket / Market Charm / Frost Lantern upgrades and basket-full message", "night look of Glowberry glow"]
+}
