@@ -1,6 +1,6 @@
 # VentureOS
 
-A single-operator autonomous venture company for short-form video, Roblox games, and a trend-led shop. Agents should find opportunities, analyze them, create complete work, check it, and prepare upload-ready deliverables around the monthly profit target.
+A single-operator autonomous venture company for short-form video, games, and a trend-led shop. Agents should find opportunities, analyze them, create complete work, check it, and prepare upload-ready deliverables around the monthly profit target.
 
 Agents research, draft, build, and check. The company loop can run bounded non-publishing actions under its policy, including creating an optional Roblox game pass. **Posts, game releases, updates, and store listings stay at the final upload handoff.** Paid actions only run when company and venture monthly caps are set and the cost is known. The monthly target is a planning metric only; it never raises budgets or relaxes checks.
 
